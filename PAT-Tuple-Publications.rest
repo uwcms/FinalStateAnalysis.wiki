@@ -3,7 +3,6 @@ This page has links to the various PAT tuple productions.   Each production maps
 2012-05-28-PatTuple
 -------------------
 
-This initial production also includes 2012-05-29 (to fix CRAB problems).  See 2012-05-28-PatTuple_.
+This initial production also includes 2012-05-29 (to fix CRAB problems).  See [[2012-05-28-PatTuple]].
 
-_2012-05-28-PatTuple:
 
