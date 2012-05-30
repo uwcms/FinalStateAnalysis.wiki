@@ -1,0 +1,2 @@
+This page has links to the various PAT tuple productions.   Each production maps a DBS AOD sample to a DBS PAT tuple sample.
+
