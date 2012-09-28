@@ -1,8 +1,0 @@
-This page has links to the various PAT tuple productions.   Each production maps a DBS AOD sample to a DBS PAT tuple sample.
-
-2012-05-28-PatTuple
--------------------
-
-This initial production also includes 2012-05-29 (to fix CRAB problems).  See [[2012-05-28-PatTuple]].
-
-
