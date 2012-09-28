@@ -1,12 +1,12 @@
 ## W+Jets Request
 
-    Target analysis: Htt + Wbb + WJets
-    Issue: https://github.com/uwcms/FinalStateAnalysis/issues/14
-    CMSSW version: 5_3_X
-    Code version: ..find link..
-    Requestor: W+Jets Analysis
-    hdfs link: /hdfs/store/user/tapas/2012-10-XX-8TeV-PatTuple
-    known issues: Not Yet
+* **Target analysis:** Htt + Wbb + WJets
+*     **Issue:** https://github.com/uwcms/FinalStateAnalysis/issues/14
+*     **CMSSW version:** 5_3_X
+*     **Code version:** ..find link..
+*     **Requestor:** W+bb Analysis
+*     **hdfs link:** /hdfs/store/user/tapas/2012-10-XX-8TeV-PatTuple
+*     **known issues:** Not Yet
 
 ## Samples Requested
 
