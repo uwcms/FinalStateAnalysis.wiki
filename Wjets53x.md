@@ -6,7 +6,7 @@
 *     **Code version:** ..find link..
 *     **Requestor:** W+bb Analysis
 *     **hdfs link:** /hdfs/store/user/tapas/2012-10-XX-8TeV-PatTuple
-*     **known issues:** Not Yet
+*     **known problems:** Not Yet
 
 ## Samples Requested
 
