@@ -1,10 +1,11 @@
-### 10/September request
+## 10/September request
 
+* **Target Analysis:** Any 7 TeV analysis 
 * **CMSSW version:**   4_2_8
 * **Code version:**    ..find link..    
 * **Requestor:**       W+Jets Analysis 
 * **hdfs link:**       /hdfs/store/user/tapas/2012-09-10-7TeV-PatTuple
-* **known issues:**    2 broken electron data files (one in 2011B, one in May10)
+* **known problems:**    2 broken electron data files (one in 2011B, one in May10)
 
 ## Monte Carlo
 
