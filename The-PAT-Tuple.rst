@@ -2,6 +2,8 @@
 The PAT Tuple
 =============
 
+'[[_TOC_]]
+
 Generating PAT Tuples
 =====================
 
