@@ -1,6 +1,8 @@
 Tools
 =====
 
+'[[_TOC_]]
+
 These are various scripts that automate tedious tasks.
 
 pickEvents.py
