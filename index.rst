@@ -3,40 +3,85 @@
 The Final State Analysis Framework
 ==================================
 
+'[[_TOC_]]
+
 Philosophy
 ----------
 
 FinalStateAnalysis is a set of packages to do CMSSW data analyses.  There are
 four main steps in the workflow:
 
-1. Conversion of AOD data into PAT tuples
-2. Generation of flat ROOT ntuples (trees) from the PAT tuples
-3. Generation of ROOT files with histograms from ntuples
-4. Final plots from histograms
+1. [[The PAT Tuple]] is a central processing of AOD data into PAT tuples
+2. The PAT Tuple is slimmed into flat ROOT ntuples using the [[Ntuple Tools]]
+   package.
+3. ROOT files with histograms are made from the ntuples using the [[Plot Tools]]
+   package.
+4. Final plots are made from the histograms
 
-The final state analysis package is built around the data format PATFinalState.
-This abstract which encapsulates all of the interesting information needed by
-the analyst.   Another way of imagining the PATFinalState is that it represents
-a single row in an ntuple.  The advantage of the single object is that is both
-lightweight and that it holds references to all of the interesting information
-in the event.  Thus you can compose complex observables using only a single
-object, enabling many tasks to use the string cut parser.  This allows new cuts
-to be implemented quickly, and without writing any C++ code.
+A number of useful helper tools are also provided in other packages.
 
-Contents
-========
+Installation
+------------
 
-.. toctree::
-   :maxdepth: 1
+Current CMSSW versions: ``4_2_8`` or ``5_3_3``.  
+The installation instructions are the same for both.  
 
-   intro
-   readme
-   install
-   troubleshooting
-   pat_tuple
-   pat_tuple_generation
-   pat_tuple_list
-   tools
-   edmplugins
-   version_control
+Get a supported CMSSW release area::
+
+```bash
+  scram pro -n MyWorkingAreaName CMSSW CMSSW_VERSION
+```
+
+Checkout the FinalStateAnalysis repository::
+
+```bash
+  cd MyWorkingAreaName/src
+  git clone https://github.com/uwcms/FinalStateAnalysis.git
+```
+
+Checkout the needed CMSSW tags:
+
+```bash
+  cd FinalStateAnalysis/recipe/
+  # You need to have CVS access
+  kinit me@CERN.CH
+  # Make sure your CMSSW environment is set up
+  cmsenv
+  # Checkout needed packages and apply patches
+  ./recipe.sh
+  # Compile
+  cd ../../
+  scram b -j 8
+```
+
+You must always set up the environment::
+
+```bash
+  source FinalStateAnalysis/environment.sh
+```
+
+For python plotting enhancements, install the custom python virtualenv and extra
+packages (note this is *not* necessary for PAT tuple production)::
+
+```bash
+  ./install_python.sh
+  yolk -l # List installed packages
+```
+
+Troubleshooting
+---------------
+
+If you have troubles, please consult the [[FAQ]] first.  Talk to Evan or file an 
+issue on Github if you still can't figure it out.
+
+More Information
+----------------
+
+- [[Using Git]]
+- [[The PAT Tuple]]
+- [[Ntuple Tools]]
+- [[Plot Tools]]
+- [[Package Description]] for each subpackage
+- List of provided [[EDM Plugins]]
+- List of provided [[Helper Scripts]]
 
