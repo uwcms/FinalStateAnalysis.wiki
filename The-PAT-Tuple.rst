@@ -259,8 +259,8 @@ Available b-tag discriminators:
 * ``softMuonByPtBJetTagsAOD``
 * ``softMuonByIP3dBJetTagsAOD``
 
-Corrections
-'''''''''''
+Jet Corrections
+'''''''''''''''
 
 The L1FastJet, L2Relative, L3Absolute corrections are applied to MC & Data.  The
 L2L3Residual corrections are additionally applied to Data. Reference:
