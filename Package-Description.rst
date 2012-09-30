@@ -5,8 +5,6 @@ FinalStateAnalysis Package Description
 The Final State Analysis (FSA) package is a CMSSW analysis framework.  Common
 utilities are organized as subpackages.  
 
-The full documentation is available at http://readthedocs.org/docs/final-state-analysis/en/latest/. 
-
 DataFormats
 -----------
 
