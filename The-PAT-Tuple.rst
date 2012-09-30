@@ -2,8 +2,6 @@
 The PAT Tuple
 =============
 
-'[[_TOC_]]
-
 PAT Tuple Production
 ====================
 

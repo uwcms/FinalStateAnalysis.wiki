@@ -7,8 +7,6 @@ A summary of frequently encountered errors and their solutions.
 
 If something doesn't work, try running ``cmsenv``, and ``source FinalStateAnalysis/environment.sh`` and then try again.
 
-'[[_TOC_]]
-
 General CMSSW problems
 ----------------------
 
