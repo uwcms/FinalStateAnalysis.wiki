@@ -1,7 +1,3 @@
-=============
-The PAT Tuple
-=============
-
 PAT Tuple Production
 ====================
 

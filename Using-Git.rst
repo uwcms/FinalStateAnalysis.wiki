@@ -1,6 +1,3 @@
-Version Control
-===============
-
 The Final State Analysis package is tracked using the 
 `Git <http://git-scm.com//>`_
 version control system.   Git is different than CVS in that it's
