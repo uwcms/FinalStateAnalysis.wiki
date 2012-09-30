@@ -5,6 +5,8 @@ FinalStateAnalysis Package Description
 The Final State Analysis (FSA) package is a CMSSW analysis framework.  Common
 utilities are organized as subpackages.  
 
+The full documentation is available at http://readthedocs.org/docs/final-state-analysis/en/latest/. 
+
 DataFormats
 -----------
 
@@ -68,7 +70,7 @@ Tools for generating Tag and Probe studies.  Classes for querying Tag and Probe
 results provided by other groups (eg Muon POG) are kept here as well.
 
 recipe
-------
+---------------
 
 The recipe section contains scripts which automate installation of related
 packages.  
