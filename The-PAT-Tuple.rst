@@ -38,8 +38,8 @@ Build the crab submitters::
   python submit_tuplization_crab.py JOB_ID  
 ```
 
-You can pass wildcards to --samples to submit only some samples.  The wildcard
-matches the key name in MetaData/python/data{7,8}TeV.py
+You can pass wildcards to ``--samples`` to submit only some samples.  The wildcard
+matches the key name in ``MetaData/python/data{7,8}TeV.py``
 
 Example::
 
