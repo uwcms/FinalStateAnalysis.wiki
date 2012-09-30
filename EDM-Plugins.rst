@@ -1,6 +1,8 @@
 List of EDM Plugins
 ===================
 
+'[[_TOC_]]
+
 CandInfoPrinter
 ---------------
 
