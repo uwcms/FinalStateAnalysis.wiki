@@ -7,12 +7,12 @@ Philosophy
 ----------
 
 FinalStateAnalysis is a set of packages to do CMSSW data analyses.  There are
-three main steps in the workflow:
+four main steps in the workflow:
 
-{{{ blue-modern
-  alice->bob: Test
-  bob->alice: Test response
-}}}
+1. Conversion of AOD data into PAT tuples
+2. Generation of flat ROOT ntuples (trees) from the PAT tuples
+3. Generation of ROOT files with histograms from ntuples
+4. Final plots from histograms
 
 The final state analysis package is built around the data format PATFinalState.
 This abstract which encapsulates all of the interesting information needed by
