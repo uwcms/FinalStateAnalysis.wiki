@@ -3,8 +3,6 @@
 The Final State Analysis Framework
 ==================================
 
-'[[_TOC_]]
-
 Philosophy
 ----------
 
