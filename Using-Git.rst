@@ -13,14 +13,14 @@ Links
 -----
 
    * `Git For Scientists <http://smash.psych.nyu.edu/pages/GitTutorial/>`_
-   * `The "central" repo <https://github.com/ekfriis/FinalStateAnalysis>`_
+   * `The "central" repo <https://github.com/uwcms/FinalStateAnalysis>`_
 
 Downloading Code
 ----------------
 
 To get the code, you can clone from the master repository::
 
-  git clone git@github.com:ekfriis/FinalStateAnalysis.git
+  git clone https://github.com/uwcms/FinalStateAnalysis.git
 
 Setting up your own online repo
 -------------------------------
@@ -32,7 +32,7 @@ Now you have your own version at::
 
 now get a local copy of your remote version::
 
-  git clone git@github.com:YOURNAME/FinalStateAnalysis.git
+  git clone https://github.com/YOURNAME/FinalStateAnalysis.git
 
 You can now edit the code, and commit it as often as you like (see below).  You
 can't ever mess anyone else up with conflicts like in CVS so do it often. When
@@ -52,4 +52,4 @@ To commit a file, first add it to the "index" of changes to be commited::
 
 Once you're ready to commit, run::
 
-  git commit -m "my commit message"
+  git commit -m "my informative commit message"
