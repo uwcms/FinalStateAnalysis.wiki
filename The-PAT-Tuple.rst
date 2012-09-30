@@ -28,8 +28,8 @@ isMC
 For quick test convenience, working AOD files
 for data and MC are set in the ``$dataAODFile`` and ``$mcAODFile`` variables.
 
-Batch submission
-----------------
+CRAB submission
+---------------
 
 Build the crab submitters::
 
