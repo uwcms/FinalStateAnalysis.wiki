@@ -1,27 +1,18 @@
-.. Final State Analysis Framework documentation master file, created by
-   sphinx-quickstart on Sun Dec  4 09:34:54 2011.
-   You can adapt this file completely to your liking, but it should at least
-   contain the root `toctree` directive.
 
 ==================================
 The Final State Analysis Framework
 ==================================
 
-
-About this documentation
-------------------------
-
-An online version of this documentation is available at
-http://readthedocs.org/docs/final-state-analysis/en/latest/.  This manual uses
-the Sphinx_ documentation engine.  The source can be found in ``docs/source``
-directory.  You can re-build the documentation by installing sphinx and then
-running ``make html`` in the ``docs`` directory.
-
-.. _Sphinx: http://sphinx.pocoo.org/
-
-
 Philosophy
 ----------
+
+FinalStateAnalysis is a set of packages to do CMSSW data analyses.  There are
+three main steps in the workflow:
+
+{{{ blue-modern
+  alice->bob: Test
+  bob->alice: Test response
+}}}
 
 The final state analysis package is built around the data format PATFinalState.
 This abstract which encapsulates all of the interesting information needed by
