@@ -12,12 +12,20 @@ Testing locally
 
 You can run on a local file by doing::
 
+```bash
    cd FinalStateAnalysis/PatTools/test
    ./patTuple_cfg.py isMC=0 globalTag=$datagt inputFiles=file:$dataAODFile maxEvents=1000 outputFile=myTestFile.root
+```
 
-The critical options you need to pass are ``globalTag`` and ``isMC``, which should be either ``$datagt`` or ``$mcgt``, 
-and 0 or 1, respectively.  The AOD file to process must be set as ``inputFiles``.  Note that the global tag environment
-variables are setup automatically in the ``environment.sh`` file.  Also, for quick test convenience, working AOD files
+Critical options:
+
+globalTag
+   What global tag to use.  For convenience, the environment variables
+   ``$datagt`` and ``$mcgt`` are defined in ``environment.sh``
+isMC
+   Should be either 0 or 1 to specify data or simulation, respectively.
+
+For quick test convenience, working AOD files
 for data and MC are set in the ``$dataAODFile`` and ``$mcAODFile`` variables.
 
 Batch submission
@@ -25,8 +33,10 @@ Batch submission
 
 Build the crab submitters::
 
+```bash
   cd PatTools/test
   python submit_tuplization_crab.py JOB_ID  
+```
 
 You can pass wildcards to --samples to submit only some samples.  The wildcard
 matches the key name in MetaData/python/data{7,8}TeV.py
@@ -37,16 +47,16 @@ Example::
 
 Will create submissions for Zjets and WplusJets only.
 
-For UW group mega-submissions, add ``--responsible YOUR_NAME.`` YOUR_NAME should be either "Maria", "Josh", "Ian", or "Evan"
-
 The submit_tuplization_crab.py script will create a directory ``JOB_ID`` with a multicrab.cfg in it.  
 
 Now setup your grid stuff, submit the jobs, and say goodbye to your quota::
 
+```bash
   source /cms/sw/glite3_2_5/etc/profile.d/grid_env.sh
   source /cms/sw/CRAB_2_8_1/crab.sh
   multicrab -create 
   multicrab -submit 
+```
 
 PAT Tuple Content
 =================
