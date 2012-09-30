@@ -8,9 +8,7 @@ PAT Tuple Production
 ====================
 
 To request central production of a PAT tuple, please post a request on the 
-Github issue tracker::
-
-   [[https://github.com/uwcms/FinalStateAnalysis/issues]]
+[[Github issue tracker|https://github.com/uwcms/FinalStateAnalysis/issues]].
 
 The PAT tuple production is tracked on the [[PAT Tuple Publications]] wiki page.
 
