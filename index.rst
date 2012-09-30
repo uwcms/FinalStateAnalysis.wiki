@@ -79,6 +79,7 @@ More Information
 
 - [[Using Git]]
 - [[The PAT Tuple]]
+- [[PAT Tuple Publications]]
 - [[Ntuple Tools]]
 - [[Plot Tools]]
 - [[Package Description]] for each subpackage
