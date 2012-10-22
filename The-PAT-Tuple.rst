@@ -116,6 +116,10 @@ The following electron IDs are embedded as userFloats:
 * ``WWID``
 * ``MITID`` - the 2011 MVA ID by the MIT people
 
+The loose MVA WP for the H2Tau analysis (e-mu) channel is available as:
+
+* ``userInt("mvaidwp")``
+
 The following 2012 electron MVA IDs (see `EGamma ID Recipe`_.) and RECO IDs
  are embedded as as eIDs:
 
