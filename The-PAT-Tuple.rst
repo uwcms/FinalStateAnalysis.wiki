@@ -6,7 +6,12 @@ PAT Tuple Production
 To request central production of a PAT tuple, please post a request on the 
 [[Github issue tracker|https://github.com/uwcms/FinalStateAnalysis/issues]].
 
-The PAT tuple production is tracked on the [[PAT Tuple Publications]] wiki page.
+Finding PAT tuples
+==================
+
+The PAT tuple production is tracked on the [[PAT Tuple Publications]] wiki page.   Sometimes this page is out of date.  You can search Tapas' HDFS directory with the following command::
+
+   find /hdfs/store/user/tapas -mindepth 2 -maxdepth 2 -type d | grep SEARCH_TERM
 
 PAT Tuple Content
 =================
