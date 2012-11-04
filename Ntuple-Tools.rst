@@ -16,7 +16,7 @@ to be implemented quickly, and without writing any C++ code.
 Building Ntuples
 ----------------
 
-First, ensure that all samples you need have been PAT tuplized.  Then, make sure the nice sample names (found in ``MetaData/python/dataXTeV.py``) that you need are mapped correctly to the PAT tuple directories in ``MetaData/tuples/PATTuple-XTeV.json``.
+First, ensure that all samples you need have been PAT tuplized.  Then, make sure the nice sample names (found in ``MetaData/python/dataXTeV.py``) that you need are mapped correctly to the PAT tuple directories in ``MetaData/tuples/PATTuple-XTeV.json``.  Tools for finding the locations of appropriate PAT tuples are at [[The PAT Tuple]].
 
 Then, you can submit jobs ntuple production and running::
 
