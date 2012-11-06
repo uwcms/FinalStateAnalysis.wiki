@@ -47,7 +47,8 @@ Checkout the needed CMSSW tags:
   # Make sure your CMSSW environment is set up
   cmsenv
   # Checkout needed packages and apply patches
-  ./recipe.sh
+  # This enables all options.  You can turn off things you don't need.
+  PATPROD=1 LUMI=1 LIMITS=1 ./recipe.sh
   # Compile
   cd ../../
   scram b -j 8
