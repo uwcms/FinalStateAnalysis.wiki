@@ -40,6 +40,14 @@ you want to share it, "push" it to your github account::
 Now you can request that this gets "pulled" into the master repository by going
 to your github.com site and clicking "Pull Request".
 
+If you've started by cloning someone else's repository (that you don't own), you can upload to yours by setting up (just once) your repo as a "named remote," called mygithub::
+
+   git remote add mygithub https://github.com/YOURNAME/FinalStateAnalysis.git
+
+and then push your "master" branch to the new remote "mygithub" by::
+
+   git push mygithub master
+
 Committing Code
 ---------------
 
