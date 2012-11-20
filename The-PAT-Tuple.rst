@@ -1,4 +1,4 @@
-[[_TOC_]]
+.. contents::
 
 PAT Tuple Production
 ====================
