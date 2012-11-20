@@ -1,4 +1,4 @@
-.. contents::
+.. contents:: :backlinks: "none"
 
 PAT Tuple Production
 ====================
