@@ -2,7 +2,7 @@
 The Final State Analysis Framework
 ==================================
 
-'[[_TOC_]]
+.. contents :: :backlinks: none
 
 Philosophy
 ----------
