@@ -25,4 +25,4 @@ Then, you can submit jobs ntuple production from ``NtupleTools/test`` by running
 
 For this specific case, the ntuple configuration is named ``higgs_ntuples.py`` and ``makeQuad=1 makeTNP=1 makeH2Tau=0 makeTrilepton=1 make4L=1 rerunFSA=1`` are VarParsing arguments.  The wildcards after ``--samples`` describe which samples we want to run over.
 
-Note that you need to run the 7TeV ntuples from a CMSSW 4 release, and 8 TeV from a CMSSW 5_3 release.  This example corresponds to the Higgs ntuple producer that lives in ``UWHiggs/wh``.
+Note that you need to run the 7TeV ntuples from a CMSSW 4_2_8_patch7 release, and 8 TeV from a CMSSW 5_3 release. 
