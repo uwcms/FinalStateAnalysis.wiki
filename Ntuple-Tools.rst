@@ -18,9 +18,9 @@ Building Ntuples
 
 First, ensure that all samples you need have been PAT tuplized.  Then, make sure the nice sample names (found in ``MetaData/python/dataXTeV.py``) that you need are mapped correctly to the PAT tuple directories in ``MetaData/tuples/PATTuple-XTeV.json``.  Tools for finding the locations of appropriate PAT tuples are at [[The PAT Tuple]].
 
-Then, you can submit jobs ntuple production and running::
+Then, you can submit jobs ntuple production from ``NtupleTools/test`` by running::
 
-   submit_job.py JOBID higgs_ntuples.py makeQuad=1 makeTNP=1 makeH2Tau=0 makeTrilepton=1 make4L=1 rerunFSA=1 --tuple-dirs=$fsa/MetaData/tuples/PATTuples-8TeV.json --apply-cmsRun-lumimask --input-files-per-job=1 --shared-fs  --samples "VH*" "*WZ*" "*ZZ*" "data_DoubleMu*" "data_DoubleEl*" "data_MuEG*" "Wpl*" "TT*" "Zjets*" "WW*" "*WH*" > do_higgs8TeV.txt
+   submit_job.py JOBID make_ntuples_cfg.py makeQuad=1 makeTNP=1 makeH2Tau=0 makeTrilepton=1 make4L=1 rerunFSA=1 --tuple-dirs=$fsa/MetaData/tuples/PATTuples-8TeV.json --apply-cmsRun-lumimask --input-files-per-job=1 --shared-fs  --samples "VH*" "*WZ*" "*ZZ*" "data_DoubleMu*" "data_DoubleEl*" "data_MuEG*" "Wpl*" "TT*" "Zjets*" "WW*" "*WH*" > do_higgs8TeV.txt
    bash < do_higgs8TeV.txt
 
 For this specific case, the ntuple configuration is named ``higgs_ntuples.py`` and ``makeQuad=1 makeTNP=1 makeH2Tau=0 makeTrilepton=1 make4L=1 rerunFSA=1`` are VarParsing arguments.  The wildcards after ``--samples`` describe which samples we want to run over.
