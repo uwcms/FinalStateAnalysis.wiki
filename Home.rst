@@ -40,6 +40,7 @@ Checkout the FinalStateAnalysis repository::
 
 This will checkout the lastest and greatest version of the code.  You might also want the HCP2012 compatible branch, if so you should additionally run:
 ```bash
+cd FinalStateAnalysis
 git checkout hcp2012
 ```
 and then proceed as normal.
