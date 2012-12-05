@@ -38,6 +38,12 @@ Checkout the FinalStateAnalysis repository::
   git clone https://github.com/uwcms/FinalStateAnalysis.git
 ```
 
+This will checkout the lastest and greatest version of the code.  You might also want the HCP2012 compatible branch, if so you should additionally run:
+```bash
+git checkout hcp2012
+```
+and then proceed as normal.
+
 Checkout the needed CMSSW tags:
 
 ```bash
@@ -48,6 +54,7 @@ Checkout the needed CMSSW tags:
   cmsenv
   # Checkout needed packages and apply patches
   # This enables all options.  You can turn off things you don't need.
+  # NB that in the hcp2012 changes the options won't do anything.
   PATPROD=1 LUMI=1 LIMITS=1 ./recipe.sh
   # Compile
   cd ../../
@@ -85,4 +92,3 @@ More Information
 - [[Package Description]] for each subpackage
 - List of provided [[EDM Plugins]]
 - List of provided [[Helper Scripts]]
-
