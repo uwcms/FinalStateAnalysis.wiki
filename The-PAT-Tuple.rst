@@ -36,7 +36,7 @@ The PF isolation values (0.4) are available for electrons and muons via:
 * ``chargedHadronIso()``
 * ``neutralHadronIso()``
 * ``photonIso()``
-* ``pfPUChargedHadrons()`` - for applying the Delta Beta correction
+* ``userIso(2)`` - pfPUChargedHadrons for applying the Delta Beta correction
 
 The H2Tau analysis uses custom veto cones, defined at the `H2Tau working twiki`_.  
 You can get the H2Tau isolations by:
