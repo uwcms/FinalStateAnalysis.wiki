@@ -226,7 +226,7 @@ L2L3Residual corrections are additionally applied to Data. Reference:
 `IntroToJEC twiki`_.  
 
 In simulation, a smearing correction (see PAS JME-10-014)
-is additionally computed to correct the simulated jet energy resolution.
+is additionally computed (but not applied by default) to correct the simulated jet energy resolution.
 The energy corrections are applied after the smearing is done.
 
 .. _IntroToJEC twiki: https://twiki.cern.ch/twiki/bin/view/CMS/IntroToJEC
