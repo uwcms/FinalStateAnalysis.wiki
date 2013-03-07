@@ -173,6 +173,19 @@ fixme)
 
 returns a reco::CandidatePtr pointing to a reco::GsfElectron.
 
+Photons
+-------
+
+The following ID's are implemented in the cleanPatPhotons, based on: https://twiki.cern.ch/twiki/bin/viewauth/CMS/CutBasedPhotonID2012
+
+* ``userInt('ConvSafeElectronVeto')``
+* ``userFloat('SingleTowerHoE')``
+* ``userFloat('SingleTowerHoEDepth1')``
+* ``userFloat('SingleTowerHoEDepth2')``
+* ``userInt('CBID_XXX')``
+
+Where XXX is one of "LOOSE","MEDIUM","TIGHT".
+
 Jets
 ----
 
