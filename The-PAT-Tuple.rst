@@ -189,7 +189,7 @@ Where XXX is one of "LOOSE","MEDIUM","TIGHT".
 Photons for FSR recovery
 ------------------------
 
-A collection of pat::PFParticles are stored as ``boostedFsrPhotons``.  The following isolations are implemented as userFloats.
+A collection of pat::PFParticles appropriate for ZZ FSR recovery are stored as ``boostedFsrPhotons``.  The following isolations are implemented as userFloats.
 
 * fsrPhotonPFIsoChHad04
 * fsrPhotonPFIsoChHad04pt02
