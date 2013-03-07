@@ -173,7 +173,7 @@ fixme)
 
 returns a reco::CandidatePtr pointing to a reco::GsfElectron.
 
-Photons for &gamma + X
+Photons for ɣ + X
 ----------------------
 
 The following ID's are implemented in the cleanPatPhotons, based on: https://twiki.cern.ch/twiki/bin/viewauth/CMS/CutBasedPhotonID2012
