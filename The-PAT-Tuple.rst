@@ -173,8 +173,8 @@ fixme)
 
 returns a reco::CandidatePtr pointing to a reco::GsfElectron.
 
-Photons
--------
+Photons for &gamma + X
+----------------------
 
 The following ID's are implemented in the cleanPatPhotons, based on: https://twiki.cern.ch/twiki/bin/viewauth/CMS/CutBasedPhotonID2012
 
@@ -185,6 +185,24 @@ The following ID's are implemented in the cleanPatPhotons, based on: https://twi
 * ``userInt('CBID_XXX')``
 
 Where XXX is one of "LOOSE","MEDIUM","TIGHT".
+
+Photons for FSR recovery
+------------------------
+
+A collection of pat::PFParticles are stored as ``boostedFsrPhotons``.  The following isolations are implemented as userFloats.
+
+* fsrPhotonPFIsoChHad04
+* fsrPhotonPFIsoChHad04pt02
+* fsrPhotonPFIsoNHad04
+* fsrPhotonPFIsoPhoton04
+* fsrPhotonPFIsoChHadPU04
+* fsrPhotonPFIsoChHadPU04pt02
+* fsrPhotonPFIsoChHad03
+* fsrPhotonPFIsoChHad03pt02
+* fsrPhotonPFIsoNHad03
+* fsrPhotonPFIsoPhoton03
+* fsrPhotonPFIsoChHadPU03
+* fsrPhotonPFIsoChHadPU03pt02
 
 Jets
 ----
