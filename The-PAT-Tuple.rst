@@ -191,18 +191,18 @@ Photons for FSR recovery
 
 A collection of pat::PFParticles appropriate for ZZ FSR recovery are stored as ``boostedFsrPhotons``.  The following isolations are implemented as userFloats.
 
-* fsrPhotonPFIsoChHad04
-* fsrPhotonPFIsoChHad04pt02
-* fsrPhotonPFIsoNHad04
-* fsrPhotonPFIsoPhoton04
-* fsrPhotonPFIsoChHadPU04
-* fsrPhotonPFIsoChHadPU04pt02
-* fsrPhotonPFIsoChHad03
-* fsrPhotonPFIsoChHad03pt02
-* fsrPhotonPFIsoNHad03
-* fsrPhotonPFIsoPhoton03
-* fsrPhotonPFIsoChHadPU03
-* fsrPhotonPFIsoChHadPU03pt02
+* ``fsrPhotonPFIsoChHad04``
+* ``fsrPhotonPFIsoChHad04pt02``
+* ``fsrPhotonPFIsoNHad04``
+* ``fsrPhotonPFIsoPhoton04``
+* ``fsrPhotonPFIsoChHadPU04``
+* ``fsrPhotonPFIsoChHadPU04pt02``
+* ``fsrPhotonPFIsoChHad03``
+* ``fsrPhotonPFIsoChHad03pt02``
+* ``fsrPhotonPFIsoNHad03``
+* ``fsrPhotonPFIsoPhoton03``
+* ``fsrPhotonPFIsoChHadPU03``
+* ``fsrPhotonPFIsoChHadPU03pt02``
 
 Jets
 ----
