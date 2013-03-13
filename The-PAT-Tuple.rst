@@ -285,34 +285,34 @@ Discriminators
 ''''''''''''''
 The standard complement of discriminators are available.
 
-* "byIsolationMVAraw"
-* "byLooseIsolationMVA"
-* "byMediumIsolationMVA"
-* "byTightIsolationMVA"
-* "byIsolationMVA2raw"
-* "byLooseIsolationMVA2"
-* "byMediumIsolationMVA2"
-* "byTightIsolationMVA2"
-* "againstElectronMVA2raw"
-* "againstElectronMVA2category"
-* "againstElectronVLooseMVA2"
-* "againstElectronLooseMVA2"
-* "againstElectronMediumMVA2"
-* "againstElectronTightMVA2"
-* "byLooseCombinedIsolationDeltaBetaCorr3Hits"
-* "byMediumCombinedIsolationDeltaBetaCorr3Hits"
-* "byTightCombinedIsolationDeltaBetaCorr3Hits"
-* "byCombinedIsolationDeltaBetaCorrRaw3Hits"
-* "againstElectronMVA3raw"
-* "againstElectronMVA3category"
-* "againstElectronLooseMVA3"
-* "againstElectronMediumMVA3"
-* "againstElectronTightMVA3"
-* "againstElectronVTightMVA3"
-* "againstElectronDeadECAL"
-* "againstMuonLoose2"
-* "againstMuonMedium2"
-* "againstMuonTight2"
+* ``byIsolationMVAraw``
+* ``byLooseIsolationMVA``
+* ``byMediumIsolationMVA``
+* ``byTightIsolationMVA``
+* ``byIsolationMVA2raw``
+* ``byLooseIsolationMVA2``
+* ``byMediumIsolationMVA2``
+* ``byTightIsolationMVA2``
+* ``againstElectronMVA2raw``
+* ``againstElectronMVA2category``
+* ``againstElectronVLooseMVA2``
+* ``againstElectronLooseMVA2``
+* ``againstElectronMediumMVA2``
+* ``againstElectronTightMVA2``
+* ``byLooseCombinedIsolationDeltaBetaCorr3Hits``
+* ``byMediumCombinedIsolationDeltaBetaCorr3Hits``
+* ``byTightCombinedIsolationDeltaBetaCorr3Hits``
+* ``byCombinedIsolationDeltaBetaCorrRaw3Hits``
+* ``againstElectronMVA3raw``
+* ``againstElectronMVA3category``
+* ``againstElectronLooseMVA3``
+* ``againstElectronMediumMVA3``
+* ``againstElectronTightMVA3``
+* ``againstElectronVTightMVA3``
+* ``againstElectronDeadECAL``
+* ``againstMuonLoose2``
+* ``againstMuonMedium2``
+* ``againstMuonTight2``
 
 The seed jets are available via the ``userCand('patJet')`` function.
 The corrected jet pt is stored as ``userFloat('jetPt')``.  This always exists,
