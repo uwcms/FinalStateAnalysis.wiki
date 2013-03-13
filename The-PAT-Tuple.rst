@@ -285,6 +285,27 @@ Discriminators
 ''''''''''''''
 The standard complement of discriminators are available.
 
+* ``decayModeFinding``
+* ``byVLooseIsolation``
+* ``byLooseIsolation``
+* ``byMediumIsolation``
+* ``byTightIsolation``
+* ``byVLooseIsolationDeltaBetaCorr``
+* ``byLooseIsolationDeltaBetaCorr``
+* ``byMediumIsolationDeltaBetaCorr``
+* ``byTightIsolationDeltaBetaCorr``
+* ``byVLooseCombinedIsolationDeltaBetaCorr``
+* ``byLooseCombinedIsolationDeltaBetaCorr``
+* ``byMediumCombinedIsolationDeltaBetaCorr``
+* ``byTightCombinedIsolationDeltaBetaCorr``
+* ``byCombinedIsolationDeltaBetaCorrRaw``
+* ``againstElectronLoose``
+* ``againstElectronMedium``
+* ``againstElectronTight``
+* ``againstElectronMVA``
+* ``againstMuonLoose``
+* ``againstMuonMedium``
+* ``againstMuonTight``
 * ``byIsolationMVAraw``
 * ``byLooseIsolationMVA``
 * ``byMediumIsolationMVA``
