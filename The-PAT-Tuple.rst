@@ -138,7 +138,7 @@ The following 2012 electron MVA IDs (see `EGamma ID Recipe`_.) and RECO IDs
 
 The following 2011 electron MVA ID related information is embedded:
 
-* ``userFloat("hasConversion")`` UPDATE: this has a bug, use ``userInt("hasMatchedConversion")`` instead.
+* ``userFloat("hasConversion")`` UPDATE: this has a bug, use ``userInt("HasMatchedConversion")`` instead.
 * ``userInt("missingHits")`` - number of missing hits 
 * ``userFloat("idDZ")`` - dz used for MVA id
 * ``userFloat("MVA")`` - raw MVA value
