@@ -108,7 +108,7 @@ jet doesn't exist, the "jet pt" is equal to the muon Pt.
 The distance to the jet is ``userFloat('jetDR')``.
 
 Rochester Corrections
----------------------
+'''''''''''''''''''''
 
 The following Rochester corrections for the pT are available:
 
