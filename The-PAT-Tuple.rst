@@ -107,6 +107,16 @@ The jet pt is stored as ``userFloat('jetPt')``.  If the
 jet doesn't exist, the "jet pt" is equal to the muon Pt.  
 The distance to the jet is ``userFloat('jetDR')``.
 
+Rochester Corrections
+=====================
+
+The following Rochester corrections for the pT are available:
+
+*  ``userFloat("RochCor2012")``
+*  ``userFloat("RochCor2012_errUp")``
+*  ``userFloat("RochCor2012_errDown")``
+
+Roch2011A and Roch2011B are also available.
 
 Electrons
 ---------
