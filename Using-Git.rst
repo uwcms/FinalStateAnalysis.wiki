@@ -11,6 +11,8 @@ Links
 
    * `Git For Scientists <http://smash.psych.nyu.edu/pages/GitTutorial/>`_
    * `The "central" repo <https://github.com/uwcms/FinalStateAnalysis>`_
+   * `Try GitHub <http://try.github.io/levels/1/challenges/1>`_
+   * `Git Immersion <http://gitimmersion.com/>`_
 
 Downloading Code
 ----------------
