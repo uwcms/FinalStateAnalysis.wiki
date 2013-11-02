@@ -32,7 +32,6 @@ More Information
 ----------------
 
 - [[Using Git]]
-- [[Developing in FSA]]
 - [[The PAT Tuple]]
 - [[PAT Tuple Publications]]
 - [[Ntuple Tools]]
