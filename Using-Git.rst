@@ -63,6 +63,10 @@ A safer way to perform the merge (to help ensure your master branch matches exac
   git fetch upstream
   git merge --ff-only upstream/master
 
+After updating your master branch with UWCMS, you generally push it to GitHub to keep your remote repository up-to-date as well::
+
+  git push origin master
+
 If You've Cloned Someone Else's Repository
 ------------------------------------------
 
