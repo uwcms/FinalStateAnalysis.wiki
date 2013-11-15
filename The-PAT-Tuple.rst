@@ -435,3 +435,15 @@ Now setup your grid stuff, submit the jobs, and say goodbye to your quota::
   multicrab -create 
   multicrab -submit 
 ```
+
+Helpful Tips
+-------------
+Resubmit Failed Jobs
+```
+ls /scratch/$USER/_DIRECTORY_/*/dags/dag.status | xargs grep -lir ERR | sed -e "s|status|rescue001|" | xargs -I{} -n 1 farmoutAnalysisJobs --rescue-dag-file={}
+```
+
+Make a directory (and nested directories) readable/writable by CONDOR.
+```
+find . -type d  -exec fs setacl -dir '{}' -acl condor-hosts rlidkw \;
+```
