@@ -86,3 +86,19 @@ external package that needs to be downloaded and installed::
    cd $CMSSW_BASE/src/FinalStateAnalysis/recipe
    ./install_python.sh
 
+
+Compiletime Errors
+------------------
+
+Unused Variable Error
+'''''''''''''''''''''
+When upgrading to SLC6, you may encounter an error similar to this when compiling::
+
+    ...
+    /afs/cern.ch/cms/sw/ReleaseCandidates/vol1/slc5_amd64_gcc472/external/clhep/2.1.3.1-cms2/include/CLHEP/Units/PhysicalConstants.h:80:21: error: 'CLHEP::electron_charge' defined but not used [-Werror=unused-variable]
+    cc1plus: some warnings being treated as errors
+    gmake: ***[tmp/slc5_amd64_gcc472/src/FastSimulation/ShowerDevelopment/src/FastSimulationShowerDevelopment/HDShower.o] Error 1
+
+To switch off the ``-Werror=unused-variable`` flag, run scram with::
+
+    USER_CXXFLAGS="-Wno-delete-non-virtual-dtor -Wno-error=unused-but-set-variable -Wno-error=unused-variable" scram b
