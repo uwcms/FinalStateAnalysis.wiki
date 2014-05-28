@@ -33,3 +33,14 @@ Then, you can submit jobs ntuple production from ``NtupleTools/test`` by running
 For this specific case, the ntuple configuration is named ``higgs_ntuples.py`` and ``makeQuad=1 makeTNP=1 makeH2Tau=0 makeTrilepton=1 make4L=1 rerunFSA=1`` are VarParsing arguments.  The wildcards after ``--samples`` describe which samples we want to run over.
 
 Note that you need to run the 7TeV ntuples from a CMSSW 4_2_8_patch7 release, and 8 TeV from a CMSSW 5_3 release. 
+
+HZZ4L Ntuples
+-------------
+
+When n-tuples are run for 4-lepton final states, the different permutations of the leptons in the event are represented as different rows in the n-tuples, so you sometimes have multiple rows for a single event. Because of Final State Radiation, this approach doesn't work well for the event reconstruction used in HZZ4L.
+
+A separate producer was written to perform the event reconstruction with Final State Radiation as used by HZZ4L: ``PatTools/plugins/PATQuadFinalStateBuilderHzzT_h``. This analyzer produces exactly one row in the n-tuple per event. It also calls the ``ZZMatrixElement`` package and attaches the kinematic angles to the event as ``UserFloats``.
+
+To run HZZ4L n-tuples, FSA must be installed with ``HZZ=1 PATPROD=1 LUMI=1 ./recipe.sh``. To run n-tuples, do::
+
+    make_ntuples_cfg.py channels="zz" zzMode=1 rerunFSA=1
