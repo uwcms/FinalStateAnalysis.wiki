@@ -183,6 +183,13 @@ fixme)
 
 returns a reco::CandidatePtr pointing to a reco::GsfElectron.
 
+Electron Regression and Calibration
+'''''''''''''''''''''''''''''''''''
+
+In HZZ4L, the electrons include energy regression and calibration defined here: [[HZZ4L Electrons|https://twiki.cern.ch/twiki/bin/viewauth/CMS/HiggsZZ4lPaper2013#Electrons]]
+
+To run them in the PAT-tuples, run the PAT-tuplization with ``eleReg=1``. The relevant code that runs the regression and calibration is located here: [[PatTools/python/patTupleProduction|https://github.com/uwcms/FinalStateAnalysis/blob/master/PatTools/python/patTupleProduction.py#L232]]
+
 Photons for ɣ + X
 ----------------------
 
