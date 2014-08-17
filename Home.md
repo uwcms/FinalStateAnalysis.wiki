@@ -25,8 +25,8 @@ See the main [README](https://github.com/uwcms/FinalStateAnalysis/blob/master/RE
 Troubleshooting
 ---------------
 
-If you have troubles, please consult the [[FAQ]] first.  Talk to Evan or file an 
-issue on Github if you still can't figure it out.
+If you have troubles, please consult the [[FAQ]] first.  File an 
+issue on Github if you still can't figure it out (or contact Austin/Maria/Isobel).
 
 More Information
 ----------------
