@@ -85,7 +85,16 @@ ImportError: No module named ...
 ''''''''''''''''''''''''''''''''
 
 Generally this means that you have either not setup your environment, or not 
-compiled the area.  (``scram b -j 6`` in the ``src/`` directory)
+compiled the area (``scram b -j 6`` in the ``src/`` directory). Make sure that
+scram b compiled the code successfully, without errors!
+
+In CMSSW_7_X_X, the default compiler flags include some "tight" flags which
+cause coding errors that are typically treated as warnings by the compiler, such as
+unused variables or comparison between signed and unsigned data types, to be
+treated as errors, causing unsuccessful compilation if these are encountered. 
+It is necessary to relax these, which can be done by setting USER_CXXFLAGS. The
+necessary flags are set in environment.sh, so you should not encounter this if you
+have set your environment correctly.
 
 
 ImportError: No module named rootpy
