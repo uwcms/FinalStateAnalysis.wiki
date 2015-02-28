@@ -20,8 +20,8 @@ To run over a single file, execute (for example)::
 
    cmsRun make_ntuples_cfg.py channels="zh" rerunFSA=1 inputFiles="file:/hdfs/store/user/tapas/patTuple_A-Zh-mmtt-PU025.root"
 
-Building Ntuples
-----------------
+Building Ntuples from UW PATtuples
+-----------------------------------
 
 First, ensure that all samples you need have been PAT tuplized.  Then, make sure the nice sample names (found in ``MetaData/python/dataXTeV.py``) that you need are mapped correctly to the PAT tuple directories in ``MetaData/tuples/PATTuple-XTeV.json``.  Tools for finding the locations of appropriate PAT tuples are at [[The PAT Tuple]].
 
@@ -33,6 +33,13 @@ Then, you can submit jobs ntuple production from ``NtupleTools/test`` by running
 For this specific case, the ntuple configuration is named ``higgs_ntuples.py`` and ``makeQuad=1 makeTNP=1 makeH2Tau=0 makeTrilepton=1 make4L=1 rerunFSA=1`` are VarParsing arguments.  The wildcards after ``--samples`` describe which samples we want to run over.
 
 Note that you need to run the 7TeV ntuples from a CMSSW 4_2_8_patch7 release, and 8 TeV from a CMSSW 5_3 release. 
+
+Building Ntuples from MiniAOD
+------------------------------
+
+MiniAOD is a data format introduced in Spring 2014 which is intended to largely replace group-specific PATtuples (https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookMiniAOD). Thus if the MiniAOD data is available and sufficient for your analysis, you will only need the Ntuplization capabilities of FSA. You should check out the branch miniAOD_dev, which has been modified for Ntuplization of MiniAOD
+
+
 
 HZZ4L Ntuples
 -------------
