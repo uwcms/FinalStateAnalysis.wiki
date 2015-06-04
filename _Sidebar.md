@@ -7,4 +7,6 @@
 - [[Package Description]] for each subpackage
 - List of provided [[EDM Plugins]]
 - List of provided [[Helper Scripts]]
-- [[Definitions]]
+- Definitions and Additional Information
+  - [[What is an Ntuple?]]
+  - [[What are flat Ntuples?]]
