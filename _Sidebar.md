@@ -1,4 +1,7 @@
 - [[Using Git]]
+- [[Devoping in FSA]]
+  - [[Using Git for Development]]
+  - [[Understanding the Software]]
 - [[The PAT Tuple]]
 - [[PAT Tuple Publications]]
 - [[Ntuple Tools]]
