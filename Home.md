@@ -5,7 +5,7 @@ The Final State Analysis Framework
 Philosophy
 ----------
 
-Final State Analysis is the software package used by the University of Wisconsin CMS group (and friends) for creating [ntuples][What is an Ntuple?] (more specifically, [[What is a flat Ntuple]]) from PAT files. 
+Final State Analysis is the software package used by the University of Wisconsin CMS group (and friends) for creating [ntuples](What is an Ntuple?) (more specifically, [[What is a flat Ntuple]]) from PAT files. 
 
 Workflow
 ------------
