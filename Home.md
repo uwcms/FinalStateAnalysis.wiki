@@ -14,7 +14,7 @@ Workflows
 
 Two separate workflows are supported in FSA, depending on whether the user begins with AOD or MiniAOD files. For more information on analysis flows used at UW, see the [UW HEP Twiki](https://twiki.cern.ch/twiki/bin/view/CMS/WisconsinHighEnergyPhysics#Using_CMSSW)
 
-1. Starting with [MiniAOD][The MiniAOD data format]
+1. Starting with [MiniAOD](The MiniAOD data format)
   1. Ntuples are created directly from centrally produced MiniAOD EDM files (usually accessed through xrootd) using [[Ntuple Tools]]
    package.
   2. ROOT files with histograms, or trees with only events passing analysis selections, are created by user-specific analysis code 
