@@ -2,6 +2,7 @@
 - Developing in FSA
   - [[Using Git for Development]]
   - [[Introduction]]
+  - [[Adding Ntuple Variables]]
 - [[The PAT Tuple]]
 - [[PAT Tuple Publications]]
 - [[Ntuple Tools]]
