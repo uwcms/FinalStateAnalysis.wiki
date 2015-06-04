@@ -5,7 +5,7 @@ The Final State Analysis Framework
 Philosophy
 ----------
 
-Final State Analysis is the software package used by the University of Wisconsin CMS group (and friends) for creating [ntuples](What is an Ntuple? ) (more specifically, [[What is a flat Ntuple]]) from PAT files. 
+Final State Analysis (FSA) is the software package used by the University of Wisconsin CMS group (and friends) for creating [ntuples](What is an Ntuple) from official CMS AOD or miniAOD EDM files. The ntuples created by FSA are [What is a flat Ntuple](*flat*) and follow a predictable naming and organizational format for ease of use in analysis code. 
 
 Workflow
 ------------
