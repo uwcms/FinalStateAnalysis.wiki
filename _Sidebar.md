@@ -1,5 +1,5 @@
 - [[Using Git]]
-- [[Devoping in FSA]]
+- [[Developing in FSA]]
   - [[Using Git for Development]]
   - [[Understanding the Software]]
 - [[The PAT Tuple]]
