@@ -5,7 +5,7 @@ The Final State Analysis Framework
 Philosophy
 ----------
 
-Final State Analysis is the software package used by the University of Wisconsin CMS group (and friends) for creating [[Definitions]](flat ntuples) from PAT files. 
+Final State Analysis is the software package used by the University of Wisconsin CMS group (and friends) for creating [[What is an Ntuple?]][ntuples] (more specifically, [[What is a flat Ntuple]][ntuples]) from PAT files. 
 
 Workflow
 ------------
@@ -14,12 +14,12 @@ Workflow
 
 2. Starting with AOD
 
-1. [[The PAT Tuple]] is a central processing of AOD data into PAT tuples (7 and 8 TeV analyses only)
-2. The PAT Tuple is slimmed into flat ROOT ntuples using the [[Ntuple Tools]]
+  1. [[The PAT Tuple]] is a central processing of AOD data into PAT tuples (7 and 8 TeV analyses only)
+  2. The PAT Tuple is slimmed into flat ROOT ntuples using the [[Ntuple Tools]]
    package.
-3. ROOT files with histograms are made from the ntuples using the [[Plot Tools]]
+  3. ROOT files with histograms are made from the ntuples using the [[Plot Tools]]
    package. (Typically, users create there own plotting scripts. This package is not maintained.)
-4. Final plots are made from the histograms
+  4. Final plots are made from the histograms
 
 3. Additional Tools
 
@@ -31,8 +31,8 @@ See the main [README](https://github.com/uwcms/FinalStateAnalysis/blob/master/RE
 Troubleshooting
 ---------------
 
-If you have troubles, please consult the [[FAQ]] first.  File an 
-issue on Github if you still can't figure it out (or contact Austin/Maria/Isobel/Devin/Nate).
+If you have troubles, please consult the [[FAQ]] first. File an 
+issue on Github if you still can't figure it out.
 
 More Information
 ----------------
