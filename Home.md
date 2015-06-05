@@ -7,7 +7,7 @@ Philosophy
 
 Final State Analysis (FSA) is the software package used by the University of Wisconsin CMS group (and friends) for creating [ntuples](What is an Ntuple) from official CMS AOD or miniAOD EDM files. The ntuples created by FSA are [flat](What is a flat Ntuple) and follow a predictable naming and organizational format for ease of use in analysis code. 
 
-Final State Analysis implements the philosophy of [combinatorial analysis](What is Combinatorial Analysis). The implementation is built around the PATFinalState Data Format. This abstract object corresponds to a "final state candidate," like μ+τ, and encapsulates all of the interesting information needed by the analyst. The advantage of the single object is that it is both lightweight and that it holds references to all of the interesting information in the event. You can compose complex observables using only a single object, enabling many tasks to use the string cut parser. This allows new cuts to be implemented quickly, and without writing any C++ code.
+Final State Analysis implements the philosophy of [combinatorial analysis](What is Combinatorial Analysis). The implementation is built around the PATFinalState Data Format. This abstract object corresponds to a "final state candidate," like μ+τ, and encapsulates all of the interesting information needed by the analyst. The advantage of the single object is that it is both lightweight and that it holds references to all of the interesting information in the event. You can compose complex observables using only a single object, enabling many tasks to use the [string cut parser](The CMSSW String Cut Parser in FSA). This allows new cuts to be implemented quickly, and without writing any C++ code.
 
 Workflows
 ------------
