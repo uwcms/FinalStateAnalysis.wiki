@@ -7,5 +7,7 @@ Background Knowledge Necessary for Development
   - Some familiarity with the python programming language.
   - Some familiarity with CMS Software and its organization
 
-2. Larger Development Task
-  - Strong understanding of CMS Software and 
+2. Larger Development Tasks
+  - Strong understanding of CMS Software
+  - Strong familiarity with python programming language
+  - Understanding of C++ and object oriented design
