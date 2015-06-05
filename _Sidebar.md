@@ -4,7 +4,7 @@
   - [[Introduction]]
   - [[Adding Ntuple Variables]]
 - [[The PAT Tuple]]
-- [[PAT Tuple Publications]]
+  - [[PAT Tuple Publications]]
 - [[Ntuple Tools]]
   - [[Subsection]]
 - [[Plot Tools]]
